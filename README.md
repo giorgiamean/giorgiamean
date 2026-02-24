@@ -1,6 +1,6 @@
 # Giorgia Minello
 
-**Post-Doc Researcher · Ca' Foscari University of Venice**
+**Researcher · Ca' Foscari University of Venice**
 
 Computer Scientist working on Machine Learning, Graph Neural Networks, Natural Language Processing, and Structural Pattern Recognition. PhD in Computer Science from Ca' Foscari (2019). Involved in European Horizon projects (ODYCCEUS, ISEED, iNEST) and international collaborations across Barcelona, Hong Kong, Shenzhen, Birmingham, and York.
 
@@ -19,8 +19,8 @@ Computer Scientist working on Machine Learning, Graph Neural Networks, Natural L
 
 ### 🏛️ Affiliations
 
-**Current** — Post-Doc, Dept. of Environmental Sciences, Informatics and Statistics, Ca' Foscari University of Venice  
-Supervisor: Prof. Andrea Torsello · Project: *DESCGEN: generative models for structured environmental data*
+**Current** — Researcher, Dept. of Environmental Sciences, Informatics and Statistics, Ca' Foscari University of Venice  
+Supervisor: Prof. Andrea Torsello · Project: *DESCGEN: Generative Models for Structured Environmental Data*
 
 **Previous** — Non-Tenured Assistant Professor (RTDa), Ca' Foscari (2022–2025) · Project: *iNEST – Interconnected Nord-Est Innovation Ecosystem*
 
